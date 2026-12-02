@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reparos e Serviços Residenciais</title>
+<style>
+:root{--bg:#fffaf2;--card:#ffffff;--text:#1f2a37;--muted:#5b6673;--brand:#e8590c;--brand-d:#c2410c;--dark:#16212e;--line:#eadfce;--on-brand:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121821;--card:#1b2431;--text:#eef2f6;--muted:#a3afbd;--line:#2a3646;--dark:#0b1017;--brand:#ff7a2e;--brand-d:#ff9455}}
+:root[data-theme="dark"]{--bg:#121821;--card:#1b2431;--text:#eef2f6;--muted:#a3afbd;--line:#2a3646;--dark:#0b1017;--brand:#ff7a2e;--brand-d:#ff9455}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:800;font-size:1.2rem}.logo span{color:var(--brand)}
+nav a{color:var(--text);text-decoration:none;margin-left:18px;font-size:.95rem}
+.btn{display:inline-block;background:var(--brand);color:var(--on-brand);padding:14px 26px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--brand-d)}
+.btn.o{background:transparent;color:var(--text);border:2px solid var(--line)}
+.hero{padding:72px 0 56px}
+.hero .wrap{display:grid;gap:36px;grid-template-columns:1.3fr 1fr;align-items:center}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--line);padding:4px 12px;border-radius:99px;font-size:.85rem;color:var(--muted);margin-bottom:16px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:16px}h1 em{color:var(--brand);font-style:normal}
+.hero p{color:var(--muted);font-size:1.1rem;margin-bottom:26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.panel{background:var(--dark);color:#fff;border-radius:18px;padding:28px;font-size:1rem}
+.panel h3{margin-bottom:12px;color:#ffb27a}.panel li{list-style:none;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)}.panel li:last-child{border:0}
+.panel li:before{content:"✔ ";color:#ffb27a}
+section{padding:56px 0}
+h2{font-size:1.8rem;margin-bottom:8px}.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card .i{font-size:1.8rem}.card h3{margin:8px 0 6px;font-size:1.1rem}.card p{color:var(--muted);font-size:.95rem}
+.steps{counter-reset:s}.steps .card:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:var(--on-brand);font-weight:800;margin-bottom:10px}
+.band{background:var(--dark);color:#fff;text-align:center;border-radius:20px;padding:44px 20px}
+.band h2{margin-bottom:10px}.band p{color:#c9d3de;margin-bottom:22px}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}nav a:not(.btn){display:none}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="logo">Reparos e <span>Serviços Residenciais</span></div>
+<nav><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a class="btn" style="padding:8px 16px" href="#contato">Orçamento</a></nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<div>
+<span class="tag">🔧 Pequenos reparos e instalações</span>
+<h1>Aquele servicinho da casa que você não tem tempo de resolver? <em>Chama a gente.</em></h1>
+<p>Reparos, montagens e instalações com capricho, pontualidade e preço justo. Você explica o problema, eu resolvo e deixo tudo limpo.</p>
+<div class="cta"><a class="btn" href="#contato">Pedir orçamento no WhatsApp</a><a class="btn o" href="#servicos">Ver serviços</a></div>
+</div>
+<div class="panel"><h3>Por que nos escolher</h3><ul>
+<li>Atendimento rápido, inclusive em cima da hora</li><li>Orçamento claro antes de começar</li><li>Ferramentas e equipamentos próprios</li><li>Limpeza do local ao final</li><li>Garantia no serviço executado</li></ul></div>
+</div></div>
+
+<section id="servicos"><div class="wrap">
+<h2>Serviços</h2><p class="sub">Tudo o que a sua casa ou escritório precisa, sem dor de cabeça.</p>
+<div class="grid">
+<div class="card"><div class="i">🛠️</div><h3>Pequenos reparos</h3><p>Portas e fechaduras, dobradiças, rejuntes, vedação, infiltrações simples e pequenos consertos em geral.</p></div>
+<div class="card"><div class="i">🪑</div><h3>Montagem de móveis</h3><p>Guarda-roupas, camas, estantes, racks, bancadas e móveis de escritório.</p></div>
+<div class="card"><div class="i">📺</div><h3>Instalação de TV e suportes</h3><p>Fixação de TV na parede, prateleiras, quadros, espelhos e nichos com segurança.</p></div>
+<div class="card"><div class="i">💡</div><h3>Elétrica básica</h3><p>Troca de tomadas, interruptores, lâmpadas, luminárias, lustres e chuveiros.</p></div>
+<div class="card"><div class="i">🚿</div><h3>Hidráulica básica</h3><p>Troca de torneiras, sifões, registros, reparo de vazamentos e instalação de ducha e vaso sanitário.</p></div>
+<div class="card"><div class="i">🪟</div><h3>Cortinas e persianas</h3><p>Instalação de varões, trilhos, cortinas e persianas, com nivelamento perfeito.</p></div>
+<div class="card"><div class="i">❄️</div><h3>Instalações diversas</h3><p>Ventilador de teto, coifa, cortina de ar, câmeras, campainhas, varais e acessórios de banheiro.</p></div>
+<div class="card"><div class="i">🎨</div><h3>Pintura e acabamentos</h3><p>Retoques, pequenas pinturas, massa corrida, silicone e acabamentos.</p></div>
+</div></div></section>
+
+<section id="como"><div class="wrap">
+<h2>Como funciona</h2><p class="sub">Simples e sem burocracia.</p>
+<div class="grid steps">
+<div class="card"><h3>Me chame</h3><p>Mande uma mensagem no WhatsApp contando o que precisa. Fotos ajudam.</p></div>
+<div class="card"><h3>Receba o orçamento</h3><p>Valor combinado antes do serviço, sem surpresas.</p></div>
+<div class="card"><h3>Agendamos</h3><p>Escolha o melhor dia e horário para você.</p></div>
+<div class="card"><h3>Serviço pronto</h3><p>Trabalho feito com cuidado e local limpo no final.</p></div>
+</div></div></section>
+
+<section id="contato"><div class="wrap"><div class="band">
+<h2>Vamos resolver isso hoje?</h2>
+<p>Fale direto com a gente e peça seu orçamento sem compromisso.</p>
+<a class="btn" href="https://wa.me/5561986218541?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+<p style="margin:18px 0 0">📞 (61) 98621-8541 · Atendimento de segunda a sábado</p>
+</div></div></section>
+</main>
+
+<footer>© Reparos e Serviços Residenciais · Pequenos reparos e instalações</footer>
+</body>
+</html>
